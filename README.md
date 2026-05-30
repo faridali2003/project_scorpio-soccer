@@ -4,6 +4,12 @@ Standalone browser **7v7 3D soccer match** from the [Project Scorpio](https://gi
 
 **Slug:** `project_scorpio__soccer`
 
+## Screenshots
+
+| Match gameplay | Stadium view |
+|----------------|--------------|
+| ![Match](docs/screenshots/01-match.png) | ![Stadium](docs/screenshots/02-stadium.png) |
+
 ## Features
 
 - FIFA-scale stadium (GLB arena)
@@ -20,16 +26,23 @@ npm install
 npm start
 ```
 
-Open **http://localhost:3000** (local machine only).
+Open **http://localhost:3000** on your machine.
 
 ## Controls
 
 - **WASD / left stick** — move
 - **Shift / RB** — sprint
-- **Space / A** — pass / tackle context
+- **Space / B** — pass / tackle context
 - **E / X** — shoot
 - **Q / Y** — switch player
-- See in-game HUD for full controller map
+- See in-game **Controls** panel for the full map
+
+## Tech highlights
+
+- Stadium loaded from `public/games/soccer/stadium.glb`
+- Match director, set pieces, and goalkeeper AI modules
+- FIFA-style camera and possession system
+- Procedural pitch overlay + day/night lighting
 
 ## Part of Project Scorpio
 
@@ -40,7 +53,7 @@ Open **http://localhost:3000** (local machine only).
 
 ## Security
 
-- No backend required — runs entirely in the browser
+- No backend required — browser-only
 - No secrets or `.env` needed
 - Do not commit personal files or API keys
 
