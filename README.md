@@ -6,9 +6,9 @@ Standalone browser **7v7 3D soccer match** from the [Project Scorpio](https://gi
 
 ## Screenshots
 
-| Match gameplay | Stadium view |
-|----------------|--------------|
-| ![Match](docs/screenshots/01-match.png) | ![Stadium](docs/screenshots/02-stadium.png) |
+| Pre-match screen | Live 7v7 match |
+|------------------|----------------|
+| ![Pre-match](docs/screenshots/02-stadium.png) | ![Match](docs/screenshots/01-match.png) |
 
 ## Features
 
